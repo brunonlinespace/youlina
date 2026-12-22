@@ -1,0 +1,40 @@
+{
+  "schema": 2,
+  "id": "youlina",
+  "name": "Youlina",
+  "version": "0.3.5",
+  "foundation_version": "0.2.8",
+  "package": "youlina",
+  "api_version": 3,
+  "publisher_id": "brunonlinespace",
+  "repository": "https://github.com/brunonlinespace/youlina",
+  "logo": "assets/youlina-logo-master.png",
+  "documentation": "README.md",
+  "entry_point": "entry:describe_workspace",
+  "modules": [
+    "workspace",
+    "video_downloader",
+    "runtime_support",
+    "smoke"
+  ],
+  "dependencies": [
+    "yt_dlp"
+  ],
+  "optional_dependencies": [
+    "yt_dlp_ejs"
+  ],
+  "version_requirements": [
+    [
+      "yt-dlp",
+      "2026.10.21",
+      ""
+    ]
+  ],
+  "commands": {
+    "--youlina-worker": "entry:worker",
+    "--youlina-sleep-worker": "entry:sleep_worker",
+    "--youlina-stop-smoke-test": "entry:stop_smoke",
+    "--youlina-video-smoke-test": "entry:video_smoke",
+    "--youlina-runtime-check": "entry:runtime_check"
+  }
+}
